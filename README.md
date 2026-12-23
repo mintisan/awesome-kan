@@ -112,6 +112,7 @@ A curated list of awesome libraries, projects, tutorials, papers, and other reso
 - [Kolmogorov-Arnold Networks for Dynamics](https://arxiv.org/abs/2602.20413) Kolmogorov-Arnold Networks for Dynamics to estimate governing equations of dynamical systems. [code](https://github.com/Center-For-Complex-Systems-Science/kandy)
 - [MexiKAN: Mexican Hat wavelet-enhanced KANs for fine-grained signal modeling](https://doi.org/10.1007/s11760-026-05580-3) | [code](https://github.com/baboonaaaa/MexiKAN) ![Github stars](https://img.shields.io/github/stars/baboonaaaa/MexiKAN) - This paper proposes a novel KAN variant that integrates the Mexican Hat wavelet into the activation design. The hat-shaped profile of the Mexican Hat wavelet accurately modeling local discontinuities and impulsive patterns, while its spectral energy concentration in the mid-to-low frequency range effectively suppresses high-frequency noise.
 - [KANLib - A Modular, Extensible and Fast Kolmogorov-Arnold Network Implementation](https://arxiv.org/abs/2606.17927) | [code](https://github.com/julianhoever/KANLib) | ![Github stars](https://img.shields.io/github/stars/julianhoever/KANLib)
+- [KAN Tables for Firmware: When to Replace Lookup Tables of Physics Models](https://arxiv.org/abs/2612.29703) | [code](https://github.com/enthropy7/kan-lookup) - An empirical study of KAN-based lookup tables for embedded inference, evaluating accuracy, memory and latency trade-offs.
 
 
 ### Theorem
