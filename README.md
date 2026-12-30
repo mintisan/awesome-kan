@@ -113,6 +113,7 @@ A curated list of awesome libraries, projects, tutorials, papers, and other reso
 - [MexiKAN: Mexican Hat wavelet-enhanced KANs for fine-grained signal modeling](https://doi.org/10.1007/s11760-026-05580-3) | [code](https://github.com/baboonaaaa/MexiKAN) ![Github stars](https://img.shields.io/github/stars/baboonaaaa/MexiKAN) - This paper proposes a novel KAN variant that integrates the Mexican Hat wavelet into the activation design. The hat-shaped profile of the Mexican Hat wavelet accurately modeling local discontinuities and impulsive patterns, while its spectral energy concentration in the mid-to-low frequency range effectively suppresses high-frequency noise.
 - [KANLib - A Modular, Extensible and Fast Kolmogorov-Arnold Network Implementation](https://arxiv.org/abs/2606.17927) | [code](https://github.com/julianhoever/KANLib) | ![Github stars](https://img.shields.io/github/stars/julianhoever/KANLib)
 - [KAN Tables for Firmware: When to Replace Lookup Tables of Physics Models](https://arxiv.org/abs/2612.29703) | [code](https://github.com/enthropy7/kan-lookup) - An empirical study of KAN-based lookup tables for embedded inference, evaluating accuracy, memory and latency trade-offs.
+- [Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code](https://arxiv.org/abs/2612.45126) | [code](https://github.com/vitaliy-ch25/nfkn) - Documents the 2004-2011 FKN, NFKN, and MS-FNN architectures, shows that identity-activated layers are special cases of KAN layers on their covered domain (zero residual branch, shared per-input knots), compares domain-alignment regimes, and introduces a PyTorch reimplementation.
 
 
 ### Theorem
@@ -165,6 +166,7 @@ A curated list of awesome libraries, projects, tutorials, papers, and other reso
 - [LinearKAN](https://github.com/catswe/LinearKAN): LinearKAN: A very fast implementation of Kolmogorov-Arnold Networks via Dynamic Input-Indexed Matrix Multiplication | ![Github stars](https://img.shields.io/github/stars/catswe/LinearKAN.svg)
 - [TruKAN](https://github.com/alibayeh/trukan): TruKAN: An efficient implementation of KANs with generic plotting and pruning functionalities that can be used to visualize any KAN model. | ![Github stars](https://img.shields.io/github/stars/alibayeh/trukan)
 - [KANLib](https://github.com/julianhoever/KANLib): A modular, extensible and fast Kolmogorov-Arnold Network implementation. | ![Github stars](https://img.shields.io/github/stars/julianhoever/KANLib)
+- [nfkn](https://github.com/vitaliy-ch25/nfkn): PyTorch implementation of arbitrary-depth Neuro-Fuzzy Kolmogorov's Networks (a KAN variant with zero residual branch and layer-shared per-input knots) with scikit-learn integration. | ![Github stars](https://img.shields.io/github/stars/vitaliy-ch25/nfkn)
 
 
 ### Library-based
